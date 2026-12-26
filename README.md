@@ -1,5 +1,8 @@
 # Holodeck
 
+> **Live Demo:** [aarav-holodeck.vercel.app/?demo](https://aarav-holodeck.vercel.app/?demo) — Live WebGPU demo
+
+
 Holodeck turns a laptop screen into a window. Move your head and you see around the things behind the glass. Pinch to take hold of them, pull them toward you, or say what you want.
 
 ![A robot joint taken apart behind the glass](docs/images/apart.jpg)
