@@ -110,3 +110,7 @@ npm run bake      # rebuild the gearbox and its removal order
 [How it works](docs/ARCHITECTURE.md), [what it builds on](docs/RESEARCH.md), [measurements](docs/BENCHMARKS.md), [demonstration script](docs/DEMO.md).
 
 MIT licence. All models and geometry here are original and made by the code in this repository. The project is not related to [allenai/Holodeck](https://github.com/allenai/Holodeck), which generates 3D environments from language, or to Star Trek.
+
+---
+
+Author: [Aarav Shah](https://github.com/aarav-shah2010) (`aarav-shah2010`)
