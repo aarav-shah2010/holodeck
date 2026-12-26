@@ -1,0 +1,18 @@
+{
+  "name": "holodeck",
+  "version": "0.1.0",
+  "description": "Turn a laptop display into a window you can look through, reach into and talk to.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server/server.ts",
+    "test": "node --test 'test/*.test.ts'",
+    "check": "node scripts/check.ts",
+    "bench": "node scripts/bench.ts",
+    "bake": "node scripts/bake.ts",
+    "native": "node scripts/native.ts"
+  },
+  "peerDependencies": { "@anthropic-ai/sdk": ">=0.136.0" },
+  "peerDependenciesMeta": { "@anthropic-ai/sdk": { "optional": true } }
+}

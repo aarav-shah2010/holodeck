@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holodeck</title>
+<meta name="description" content="A window you can look through, reach into and talk to.">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="src/app/style.css">
+</head>
+<body>
+<main id="glass">
+  <canvas id="view" tabindex="0" aria-label="The scene behind the glass. Drag things to move them, double-click for a closer look, use the arrow keys to move your head."></canvas>
+  <svg id="leaders" aria-hidden="true"></svg>
+  <div id="labels"></div>
+  <nav id="scenes" aria-label="Scenes"></nav>
+  <dl id="facts"></dl>
+  <div id="name" aria-hidden="true"></div>
+  <div class="ring" id="ring0" aria-hidden="true"></div><div class="ring" id="ring1" aria-hidden="true"></div>
+  <pre id="gauge" hidden></pre>
+</main>
+<footer id="sill">
+  <section id="talk">
+    <p id="reply" role="status" aria-live="polite"></p>
+    <form id="ask" autocomplete="off">
+      <input id="line" maxlength="300" aria-label="Ask or tell it something" placeholder="Ask, or tell it what to do">
+      <button type="button" id="mic">Hold to talk</button>
+    </form>
+    <p id="tries"></p>
+  </section>
+  <section id="dials" aria-label="Dials"></section>
+  <section id="tools">
+    <button type="button" id="cam" aria-pressed="false">Look with camera</button>
+    <button type="button" id="fit">Calibrate</button>
+    <button type="button" id="open">Open a model</button>
+    <button type="button" id="undo" disabled>Undo</button>
+    <button type="button" id="tour">Show me around</button>
+    <button type="button" id="full">Full screen</button>
+  </section>
+</footer>
+<input type="file" id="file" multiple accept=".glb,.stl,.obj,.3mf" hidden>
+<dialog id="calibrate" aria-labelledby="cal-title"></dialog>
+<div id="stop" role="alert" hidden></div>
+<div id="drop" hidden>Drop a .glb, .3mf, .stl or .obj file to put it behind the glass</div>
+<script type="module" src="src/app/main.ts"></script>
+</body>
+</html>
